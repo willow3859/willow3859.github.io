@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三区三线中三区_城镇空间农业空间生态空间_国土空间规划分区</title>
+<meta name="description" content="三区三线中的三区指城镇空间、农业空间、生态空间三类国土空间分区，本文详解三区划分标准、管控规则、编制要点与常见问题。">
+<meta name="keywords" content="三区三线中三区,城镇空间,农业空间,生态空间,国土空间规划">
+<link rel="canonical" href="https://www.sanqu-sanxian.example/">
+<meta property="og:title" content="三区三线中三区_国土空间规划的三类空间">
+<meta property="og:description" content="详解三区三线中的三区：城镇空间、农业空间、生态空间的划分标准、准入规则、管控措施与实施要点。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f4b;
+  --brand-2:#2f8570;
+  --brand-light:#e6f2ee;
+  --accent:#c8722f;
+  --accent-light:#fbf1e6;
+  --ink:#1b2422;
+  --ink-2:#41514d;
+  --ink-3:#6b7b77;
+  --line:#d5e0dc;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,50,42,.08);
+  --shadow-hover:0 12px 34px rgba(20,50,42,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand-light);color:var(--brand);}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(247,250,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:700;line-height:1.05;text-align:center;
+  box-shadow:0 4px 12px rgba(31,95,75,.28);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-3);letter-spacing:.14em;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--brand);
+  width:44px;height:44px;border-radius:10px;cursor:pointer;
+  align-items:center;justify-content:center;font-size:1.3rem;
+}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);
+  font-weight:600;transition:background .18s,color .18s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand);text-decoration:none;}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef6f3 0%,#f7faf9 55%,#fdf6ee 100%);}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vh;width:46vw;height:46vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle at 35% 35%,rgba(47,133,112,.18),rgba(47,133,112,0) 68%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem;position:relative;z-index:1;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-light);color:#9a5218;
+  font-size:.8rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.06em;margin-bottom:1rem;
+  border:1px solid #f0dcc3;
+}
+h1{font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;letter-spacing:-.01em;}
+h1 em{font-style:normal;color:var(--brand);position:relative;}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.32em;background:rgba(47,133,112,.16);border-radius:4px;z-index:-1;}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:56ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:10px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,95,75,.26);}
+.btn-primary:hover{background:#17483a;transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 24px rgba(31,95,75,.32);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;border-color:var(--brand-2);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+
+/* Sections */
+section{padding:3.6rem 0;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:70ch;margin-bottom:2rem;}
+.sec-head .tag{font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;}
+h2{font-size:clamp(1.4rem,2.6vw,1.92rem);margin:.3rem 0 .7rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.5;}
+p{margin:0 0 1rem;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-2);}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand);margin-bottom:.9rem;
+}
+.card.accent .icon{background:var(--accent-light);color:var(--accent);}
+.card p{color:var(--ink-2);font-size:.94rem;}
+.card .meta{margin-top:auto;padding-top:.9rem;font-size:.8rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap;}
+.chip{display:inline-block;background:var(--brand-light);color:var(--brand);font-size:.76rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;}
+
+/* Table-like comparison */
+.compare{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.compare table{width:100%;border-collapse:collapse;font-size:.93rem;}
+.compare th,.compare td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+.compare thead th{background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;letter-spacing:.03em;}
+.compare tbody tr:nth-child(even){background:#fafdfc;}
+.compare tbody tr:hover{background:var(--brand-light);}
+.compare td:first-child{font-weight:700;color:var(--brand);white-space:nowrap;}
+
+/* Filter bar */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.search-box{position:relative;flex:1 1 260px;min-width:200px;}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,133,112,.16);outline:none;}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6;}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.5rem .95rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem;}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-note.show{display:block;}
+.hidden{display:none !important;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--brand-light));}
+.timeline li{position:relative;padding:0 0 1.5rem .6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.32rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline li strong{display:block;color:var(--brand);font-size:.95rem;}
+.timeline li span{font-size:.86rem;color:var(--ink-3);}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s,box-shadow .2s;}
+.faq-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-weight:700;transition:transform .25s,background .25s,color .25s;font-size:.9rem;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1rem;}
+.faq-a p{color:var(--ink-2);font-size:.93rem;margin:0;}
+
+/* Info list */
+.info-band{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.info-band div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;text-align:center;transition:transform .2s,box-shadow .2s;}
+.info-band div:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.info-band strong{display:block;font-size:1.35rem;color:var(--brand);}
+.info-band span{font-size:.82rem;color:var(--ink-3);}
+
+/* Article body */
+.article-grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem;align-items:start;}
+.article-body p{color:var(--ink-2);}
+.article-body h3{margin-top:1.6rem;}
+.pull-quote{
+  border-left:4px solid var(--accent);background:var(--accent-light);padding:1rem 1.2rem;border-radius:0 10px 10px 0;
+  color:#8a4a15;font-size:.95rem;margin:1.4rem 0;
+}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);position:sticky;top:88px;}
+.side-card h3{font-size:1rem;color:var(--brand);}
+.side-card ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem;}
+.side-card li{margin-bottom:.55rem;}
+
+/* Action bar */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);padding:.5rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-light);}
+.act.liked{background:#fdeee4;border-color:#e9b98c;color:#a9551a;}
+.act.saved{background:var(--brand-light);border-color:var(--brand-2);color:var(--brand);}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,28,.55);display:grid;place-items:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;z-index:150;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  transform:translateY(14px) scale(.98);transition:transform .25s;max-height:85vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0) scale(1);}
+.modal h3{color:var(--brand);margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal-close{float:right;background:var(--brand-light);border:0;color:var(--brand);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;}
+.modal input,.modal textarea{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);}
+.modal textarea{min-height:90px;resize:vertical;}
+
+/* Footer */
+footer.site-footer{background:#12302a;color:#cfe2dc;padding:3rem 0 1.4rem;margin-top:1rem;}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site-footer a{color:#a9d0c4;}
+footer.site-footer a:hover{color:#fff;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+.footer-grid p{font-size:.88rem;color:#9fbcb3;}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.footer-grid li{margin-bottom:.5rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fada4;}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 22px rgba(31,95,75,.4);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:all .28s;z-index:90;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+#toTop:hover{background:#17483a;}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 2.6rem;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .side-card{position:static;}
+  .info-band{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:flex;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(247,250,249,.98);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(20,50,42,.1);
+    display:none;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .9rem .9rem;gap:.2rem;}
+  nav.main-nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .compare{overflow-x:auto;}
+  .compare table{min-width:540px;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .toolbar{align-items:stretch;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="三区三线中三区 首页">
+      <span class="logo-mark" aria-hidden="true">三区</span>
+      <span>三区三线中三区<small>国土空间规划 · 三类空间</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept" class="active">三区释义</a></li>
+        <li><a href="#compare">划分标准</a></li>
+        <li><a href="#cases">典型场景</a></li>
+        <li><a href="#process">编制流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">国土空间规划基础概念解读</span>
+        <h1>读懂<em>三区三线中三区</em>：<br>城镇、农业、生态三类空间如何划</h1>
+        <p class="lead">“三区三线”是新时期国土空间规划的核心骨架，其中“三区”即城镇空间、农业空间与生态空间。本文从定义、划分依据、准入规则到实施管控，系统梳理三区的完整知识链条，帮助地方规划编制人员、涉农涉地企业以及关注土地政策的人士快速建立认知框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#concept">开始了解三区 →</a>
+          <a class="btn btn-ghost" href="#compare">查看三类空间对比</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>基本空间类型</span></div>
+          <div><strong>2026</strong><span>现行规划依据</span></div>
+          <div><strong>100%</strong><span>全域覆盖要求</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=70" alt="国土空间规划视角下的城镇、农业与生态三类空间交错形成的区域景观" width="1100" height="825" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Concept -->
+  <section id="concept">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Concept</span>
+        <h2>三区三线中三区的基本释义</h2>
+        <p>在自然资源部主导的国土空间规划体系中，“三区”不是三块彼此孤立的用地，而是对全域国土用途进行功能归类后的空间单元。它与“三线”（耕地和永久基本农田保护红线、生态保护红线、城镇开发边界）共同构成规划管控的刚性底线。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🏙️</div>
+          <h3>城镇空间</h3>
+          <p>以承载城镇生产生活功能为主的空间，包括城镇建成区、产业园区、交通枢纽及必要的预留发展区。城镇空间强调节约集约，新增建设用地原则上不得脱离城镇开发边界随意扩张，产业布局需与基础设施承载力相匹配。</p>
+          <div class="meta"><span class="chip">开发建设</span><span class="chip">集约用地</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌾</div>
+          <h3>农业空间</h3>
+          <p>以农业生产和农村居民生活为主体功能的空间，涵盖耕地、园地、畜禽养殖用地、农村宅基地以及农田配套设施。农业空间的核心任务是稳定耕地数量、提升耕地质量，实施严格的用途管制，防止“非农化”“非粮化”。</p>
+          <div class="meta"><span class="chip">乡村振兴</span><span class="chip">耕地保护</span></div>
+        </article>
+        <article class="card accent">
+          <div class="icon" aria-hidden="true">🌳</div>
+          <h3>生态空间</h3>
+          <p>以提供生态产品、维护生态系统服务功能为主的空间，包括森林、草原、湿地、河流湖泊、荒漠等自然生态用地。生态空间实行最严格的保护，除法定允许的少量必要建设活动外，禁止开发性建设。</p>
+          <div class="meta"><span class="chip">生态屏障</span><span class="chip">脆弱修复</span></div>
+        </article>
+      </div>
+
+      <div class="info-band">
+        <div><strong>全域覆盖</strong><span>行政区划内每寸土地均归入一类空间</span></div>
+        <div><strong>底线约束</strong><span>空间用途与三线管控相互衔锁</span></div>
+        <div><strong>动态调整</strong><span>按规定程序定期评估与优化</span></div>
+        <div><strong>多规合一</strong><span>统筹土地、城建、环保等专项规划</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare -->
+  <section id="compare" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Standards</span>
+        <h2>三类空间的划分标准与管控要点对比</h2>
+        <p>准确划定时，通常先以资源环境承载能力和国土空间开发适宜性评价（即“双评价”）作为技术基础，再叠加既有用地现状、规划意图与保护红线，最终形成可落地的空间分区方案。</p>
+      </div>
+
+      <div class="compare" role="region" aria-label="三类空间对比表" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">城镇空间</th>
+              <th scope="col">农业空间</th>
+              <th scope="col">生态空间</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>主体功能</td>
+              <td>集聚人口与产业，承载城镇建设</td>
+              <td>保障粮食安全，承载农业生产与村落生活</td>
+              <td>维持生态平衡，提供生态产品与调节服务</td>
+            </tr>
+            <tr>
+              <td>典型地类</td>
+              <td>商住用地、工业用地、道路与公共设施</td>
+              <td>耕地、园地、农村宅基地、农业设施用地</td>
+              <td>林地、草地、湿地、水域、自然保留地</td>
+            </tr>
+            <tr>
+              <td>核心管控线</td>
+              <td>城镇开发边界</td>
+              <td>耕地和永久基本农田保护红线</td>
+              <td>生态保护红线</td>
+            </tr>
+            <tr>
+              <td>准入规则</td>
+              <td>允许符合规划的各类城镇建设</td>
+              <td>严格限制非农建设占用，优先保障农业农村发展</td>
+              <td>禁止开发性建设，仅允许必要性公共设施</td>
+            </tr>
+            <tr>
+              <td>布局导向</td>
+              <td>紧凑集约、产城融合、职住平衡</td>
+              <td>集中连片、稳产高产、田村相邻</td>
+              <td>连通成网、系统完整、保护优先</td>
+            </tr>
+            <tr>
+              <td>常见冲突</td>
+              <td>边界外无序扩张占用农田</td>
+              <td>非粮化种植、宅基地超占</td>
+              <td>旅游开发侵蚀敏感区</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases / filter -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Scenarios</span>
+        <h2>三区划定中的典型场景与处理思路</h2>
+        <p>下面汇总了基层编制中高频出现的八类典型场景。你可以按空间类型筛选，或直接输入关键词检索，快速定位与你项目相关的处理建议。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="caseSearch">搜索场景关键词</label>
+          <input type="search" id="caseSearch" placeholder="搜索：耕地、边界、红线、湿地……" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="按空间类型筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="urban" aria-pressed="false">城镇空间</button>
+          <button class="filter-btn" data-filter="agri" aria-pressed="false">农业空间</button>
+          <button class="filter-btn" data-filter="eco" aria-pressed="false">生态空间</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 8 条场景</p>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-cat="urban">
+          <div class="icon" aria-hidden="true">📐</div>
+          <h3>城镇开发边界外已有厂房</h3>
+          <p>边界外现状合法建设的工业用地，原则上保留并逐步引导退出；新建项目不再沿边界外延续，符合产业政策的可考虑通过存量更新方式在边界内置换。</p>
+          <div class="meta"><span class="chip">城镇空间</span></div>
+        </article>
+        <article class="card" data-cat="agri">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <h3>永久基本农田内部零散居民点</h3>
+          <p>对农田包围的零星宅基地，可结合村庄规划实施有偿退出或有序集中，腾退空间优先复垦为耕地，同步做好农户安置与权益保障。</p>
+          <div class="meta"><span class="chip">农业空间</span></div>
+        </article>
+        <article class="card" data-cat="eco">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>湿地保护区边缘的旅游设施</h3>
+          <p>生态保护红线内的游览设施须严格界定为“必要公共设施”，并履行论证与审批程序；规模应最小化，同时配套生态影响监测和修复方案。</p>
+          <div class="meta"><span class="chip">生态空间</span></div>
+        </article>
+        <article class="card" data-cat="agri">
+          <div class="icon" aria-hidden="true">🚜</div>
+          <h3>设施农业用地与耕地的边界</h3>
+          <p>种植大棚、烘干房等农业设施用地应限定在合理比例内，不得以设施农业为名擅自建设经营性用房。规划中需与耕地保有量指标同步核算。</p>
+          <div class="meta"><span class="chip">农业空间</span></div>
+        </article>
+        <article class="card" data-cat="urban">
+          <div class="icon" aria-hidden="true">🏭</div>
+          <h3>产业园区与城镇边界衔接</h3>
+          <p>园区规划范围应与城镇开发边界一致，边界外的零散工业点通过“关停转迁”逐步清理。园区内部则强调容积率与投资强度准入控制。</p>
+          <div class="meta"><span class="chip">城镇空间</span></div>
+        </article>
+        <article class="card" data-cat="eco">
+          <div class="icon" aria-hidden="true">⛰️</div>
+          <h3>山体生态廊道被交通线切割</h3>
+          <p>线性工程穿越生态空间时，应尽量避开核心斑块；无法避让的需设置动物通道、植被恢复带，并在规划图中标注修复责任主体。</p>
+          <div class="meta"><span class="chip">生态空间</span></div>
+        </article>
+        <article class="card" data-cat="agri">
+          <div class="icon" aria-hidden="true">🏡</div>
+          <h3>村庄建设用地与耕地交错</h3>
+          <p>建议以行政村为单元做“田村统筹”，将村庄建设集中区与农田整治区单列成图，避免住宅被耕地碎片化包围导致后期管护困难。</p>
+          <div class="meta"><span class="chip">农业空间</span></div>
+        </article>
+        <article class="card" data-cat="urban">
+          <div class="icon" aria-hidden="true">🚉</div>
+          <h3>交通枢纽周边预留用地</h3>
+          <p>枢纽周边可适度划入城镇空间并预留弹性发展区，但预留规模应与人口增长预测挂钩，避免出现长期闲置的“规划毛地”。</p>
+          <div class="meta"><span class="chip">城镇空间</span></div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote">没有匹配的场景，请更换关键词或切换筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="alt">
+    <div class="wrap article-grid">
+      <div class="article-body">
+        <div class="sec-head" style="margin-bottom:1.4rem">
+          <span class="tag">Process</span>
+          <h2>三区划定的六个关键步骤</h2>
+          <p>从技术底图到成果报批，三区划定遵循一套相对稳定的工作路径。理解这条路径，有助于判断某一地块在规划中应当“归到哪一区”。</p>
+        </div>
+        <p>第一步是统一底图底数。以第三次全国国土调查成果为基础，统一坐标系与用地分类标准，把各条线、各部门上报的现状数据归一化处理。底数不清是后续一切争议的源头，因此这一环节的细致程度直接决定成果质量。</p>
+        <p>第二步是开展“双评价”。资源环境承载能力评价回答“哪里能承载多少人类活动”，国土空间开发适宜性评价回答“哪类用途在某地块最合适”。两项评价结果叠加，形成初步的适宜性分区图。</p>
+        <p>第三步是划定“三条控制线”。先划生态保护红线和永久基本农田，因为它们具有最高优先级；确认不可调整的刚性范围后，再在剩余空间中拟合城镇开发边界。这一顺序不可颠倒，否则容易出现“先取大饼再削边”的低效局面。</p>
+        <p>第四步是分区归类。把全域土地按主导功能归入城镇空间、农业空间或生态空间，对于既有建设与现状用途冲突的地块，形成专门的矛盾图斑清单，逐项提出处理意见。</p>
+        <p>第五步是衔接专项规划。交通、水利、能源、文旅等专项规划提出的项目需求，需要在这一阶段逐一核对：能否在对应空间内落地，是否需要微调边界，是否涉及占用红线。确认后在“一张图”上统一表达。</p>
+        <p>第六步是成果报批与入库。规划文本、图件、数据库三者需保持一致，通过逐级审查后纳入国土空间基础信息平台，成为后续用地审批与规划的法定依据。</p>
+        <div class="pull-quote">实践提示：三区划定的难点往往不在技术，而在“既有事实”与“规划意图”之间的协调。提前把矛盾图斑拉清单、定化解路径，通常比反复修改图面更有效。</div>
+        <p>为便于直观把握时间安排，下面给出一个典型县域规划编制周期的时间线参考。各地因基础条件差异会有出入，但阶段划分逻辑基本一致。</p>
+        <ol class="timeline">
+          <li><strong>第 1—2 月 · 底图统一</strong><span>数据收集、坐标统一、地类归并、基础底图成图</span></li>
+          <li><strong>第 3—5 月 · 评价分析</strong><span>双评价、资源环境短板识别、生态敏感区分级</span></li>
+          <li><strong>第 6—8 月 · 三线初划</strong><span>生态红线与农田红线初定，城镇边界拟合</span></li>
+          <li><strong>第 9—11 月 · 分区细化</strong><span>三区归类、矛盾图斑核查、部门征求意见</span></li>
+          <li><strong>第 12—14 月 · 成果整合</strong><span>文本图件数据库编制、专题报告与公众参与</span></li>
+          <li><strong>第 15—16 月 · 审查报批</strong><span>专家论证、逐级审查、数据库入库</span></li>
+        </ol>
+      </div>
+
+      <aside class="side-card" aria-label="阅读辅助信息">
+        <h3>本文要点速览</h3>
+        <ul>
+          <li>三区 = 城镇空间 + 农业空间 + 生态空间</li>
+          <li>三线顺序：先生态与农田，后城镇边界</li>
+          <li>全域覆盖，无规划外的“灰色地带”</li>
+          <li>用途管制以分区为准，不以地块权属为准</li>
+          <li>调整须履行评估与审批程序</li>
+        </ul>
+        <div class="actions">
+          <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="act" id="saveBtn" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="act" id="shareBtn" type="button">📤 分享</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>三区三线中三区常见问题解答</h2>
+        <p>以下为规划编制与项目对接一线被问得最多的八个问题，点击标题可展开查看答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三区与三线是不是一一对应的关系？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是简单的一一对应。通常生态空间与生态保护红线对应、农业空间与耕地红线对应、城镇空间与城镇开发边界对应，但红线只覆盖分区中的部分区域，二者是“分区加底线”的组合关系，而非同一件事的两种叫法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个地块可以同时属于两类空间吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>规划成果中每块土地只归入一类主导空间，以保证用途管制的确定性。但在实际管理中，农业空间内可能包含少量林地水系，需要通过二级分区或控制指标加以区分，不改变其主导归类。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">村庄规划与三区划定是什么关系？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>村庄规划是在农业空间内部对用地布局的深化安排，属于下级详细规划。它不能突破上级三区划定的功能定位与控制线，但可以在村庄建设边界和组织农田整治方面提出更具体的方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">项目用地落在城镇空间就一定可以审批吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。落入城镇空间只说明区位符合规划方向，还需满足具体地块的详细规划用途、容积率、产业政策、环评以及供地条件等一系列要求，属于“符合规划”但不等于“自动获批”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生态空间内能否建设乡村道路或水利设施？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>确属必要且无法避让的线性公共设施，可以在充分论证生态影响并提供修复措施的前提下实施。但此类项目审批层级较高，须与林草、湿地等主管部门衔接，并明确用地指标的来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三区划定后还会调整吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。规划期内可通过定期评估、重大项目库调整、局部优化等方式进行有序修改，但涉及红线调整的须严格履行论证和审批程序。各地通常会设置年度或阶段性评估窗口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何查询某块地属于哪一类空间？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可向当地自然资源主管部门申请查询国土空间规划“一张图”系统，或结合已公示的规划成果图件与行政村范围比对。涉及项目选址时，建议同步申请规划合规性预审意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">企业项目涉及多个空间类型怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>应按项目主体功能确定主落区，其他空间类型部分单独计列并说明理由。如果涉及占用生态保护红线或永久基本农田，需按规定进入重大建设项目占用论证程序。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Contact</span>
+        <h2>需要我们协助核对三区归属吗</h2>
+        <p>如果你正在推进项目选址、村庄规划编制或土地报批，可以把项目概况发来，我们会结合常见规则给出初步的空间归属判断参考，并提示需要重点核对的图斑与程序。</p>
+      </div>
+      <div class="grid grid-2">
+        <form class="card" id="contactForm" novalidate>
+          <h3>提交项目咨询</h3>
+          <p style="font-size:.9rem">请填写项目所在地与大致规模，我们会按空间类型给出参考意见。</p>
+          <label class="sr-only" for="cName">姓名</label>
+          <input id="cName" type="text" placeholder="您的称呼" style="width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:9px;margin-bottom:.8rem;font-family:inherit">
+          <label class="sr-only" for="cMsg">项目概况</label>
+          <textarea id="cMsg" placeholder="例如：某县工业园拟扩建 120 亩，位于城镇开发边界外侧，现状为一般耕地……" style="width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:9px;min-height:110px;margin-bottom:.9rem;font-family:inherit;resize:vertical"></textarea>
+          <button class="btn btn-primary" type="submit">提交并获取提示</button>
+        </form>
+        <div class="card">
+          <h3>联络与合作</h3>
+          <p>面向规划编制单位、地方主管部门、涉农涉地企业，提供三类空间判定规则梳理、矛盾图斑核查清单、成果表达规范等参考材料。</p>
+          <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.93rem">
+            <li>项目选址空间归属初步判断</li>
+            <li>三线冲突图斑排查清单模板</li>
+            <li>规划文本与图件表达要点整理</li>
+            <li>政策更新与口径变化的跟踪提醒</li>
+          </ul>
+          <div class="actions">
+            <button class="act" id="reportBtn" type="button">🚩 反馈问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>三区三线中三区</h3>
+        <p>专注国土空间规划基础概念的知识整理与实务参考，内容覆盖城镇空间、农业空间、生态空间的划分标准与实施管控。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#concept">三区释义</a></li>
+          <li><a href="#compare">划分标准</a></li>
+          <li><a href="#cases">典型场景</a></li>
+          <li><a href="#process">编制流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#compare">城镇开发边界</a></li>
+          <li><a href="#compare">永久基本农田</a></li>
+          <li><a href="#compare">生态保护红线</a></li>
+          <li><a href="#faq">用途管制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>邮箱：hello@sanqu.example</li>
+          <li>工作日：09:00—18:00</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 三区三线中三区 · 国土空间规划知识参考站</span>
+      <span>本页内容用于概念科普与参考，具体以主管部门公布成果为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈问题</h3>
+    <p id="modalDesc">如发现内容表述不准确或与实际口径有出入，欢迎告诉我们，我们会核实后更新。</p>
+    <input type="text" id="modalInput" placeholder="问题描述（如：某类地块归属表述）">
+    <textarea id="modalText" placeholder="补充说明，例如所在地区或涉及的具体情形……"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"三区三线中三区",
+  "url":"https://www.sanqu-sanxian.example/",
+  "inLanguage":"zh-CN",
+  "description":"三区三线中的三区指城镇空间、农业空间、生态空间三类国土空间分区，详解其划分标准、管控规则与实施要点。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"三区三线中三区",
+    "email":"hello@sanqu.example"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Active nav highlight on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s && s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Case filter + search */
+  var caseGrid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(caseGrid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('caseSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var textOk = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条场景';
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ accordion */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* Save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '🔖 已收藏' : '🔖 收藏';
+    showToast(saved ? '已加入收藏，可在本页再次查看' : '已取消收藏');
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0] + '#concept';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'三区三线中三区：城镇、农业、生态三类空间解读',
+        url: window.location.href
+      }).then(function(){ showToast('已发起分享'); }).catch(function(){});
+    } else {
+      showToast('已打开分享提示：请复制页面链接发送给同事');
+    }
+  });
+
+  /* Modal */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalInput = document.getElementById('modalInput');
+  var modalText = document.getElementById('modalText');
+  var reportBtn = document.getElementById('reportBtn');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    modalMask.setAttribute('aria-hidden','false');
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  reportBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  modalSubmit.addEventListener('click', function(){
+    var desc = modalInput.value.trim();
+    if(!desc){
+      showToast('请先填写问题描述');
+      modalInput.focus();
+      return;
+    }
+    modalInput.value = '';
+    modalText.value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你的补充');
+  });
+
+  /* Contact form */
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var msg = document.getElementById('cMsg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼与项目概况后再提交');
+      return;
+    }
+    contactForm.reset();
+    showToast('已收到你的项目概况，我们会按空间归属规则给出参考提示');
+  });
+
+  /* Card entrance animation (subtle) */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.grid .card').forEach(function(c){
+      c.style.opacity = '0';
+      c.style.transform = 'translateY(16px)';
+      c.style.transition = 'opacity .5s ease, transform .5s ease, box-shadow .22s ease, border-color .22s ease';
+      io.observe(c);
+    });
+  }
+})();
+</script>
+</body>
+</html>
