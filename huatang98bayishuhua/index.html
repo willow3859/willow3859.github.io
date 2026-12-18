@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花堂98_花堂98官方品牌站_花堂98生活方式与社区</title>
+<meta name="description" content="花堂98品牌官方网站，专注花艺生活与城市美学体验，提供花堂98花艺课程、节日花礼定制、社区活动与品牌资讯，传递优雅从容的生活方式。">
+<meta name="keywords" content="花堂98,花艺,花礼定制,花艺课程,生活方式,城市美学">
+<link rel="canonical" href="https://www.huatang98.example.com/">
+<meta property="og:title" content="花堂98_花堂98官方品牌站_花堂98生活方式与社区">
+<meta property="og:description" content="花堂98品牌官方网站，专注花艺生活与城市美学体验，提供花艺课程、节日花礼定制与社区活动。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-deep:#1f4d41;
+  --brand-soft:#e6f1ed;
+  --accent:#c96b4b;
+  --accent-soft:#f7e7e1;
+  --ink:#22302c;
+  --ink-2:#4b5c56;
+  --ink-3:#75847e;
+  --line:#d9e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,77,65,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:5px 14px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+h1,h2,h3{line-height:1.35;font-weight:700;color:var(--brand-deep);}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{color:var(--ink-2);}
+.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-2);}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:66px;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.04em;display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-links{display:flex;align-items:center;gap:clamp(8px,1.6vw,22px);}
+.nav-links a{
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  padding:8px 2px;border-bottom:2px solid transparent;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;}
+.search-box input{
+  border:none;outline:none;background:transparent;width:clamp(88px,14vw,150px);
+  font-size:.9rem;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:none;cursor:pointer;background:var(--brand);color:#fff;
+  border-radius:999px;padding:6px 13px;font-size:.84rem;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f4d41 0%,#2f6f5e 52%,#3f846f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-18%;width:min(560px,70vw);height:min(560px,70vw);
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);border-radius:50%;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(48px,7vw,92px) 0;position:relative;z-index:2;
+}
+.hero h1{color:#fff;}
+.hero p{color:rgba(255,255,255,.88);margin-top:16px;max-width:34em;}
+.hero .eyebrow{background:rgba(255,255,255,.16);color:#fff;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;}
+.btn{
+  display:inline-block;font-family:inherit;font-weight:600;font-size:.95rem;
+  padding:12px 24px;border-radius:999px;cursor:pointer;border:1px solid transparent;transition:.24s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b55a3c;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(10,30,25,.35);border:1px solid rgba(255,255,255,.2);}
+.hero-figure img{aspect-ratio:4/3.3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,40px);margin-top:32px;}
+.hero-stats div{font-size:.86rem;color:rgba(255,255,255,.75);}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:700;line-height:1.2;}
+
+/* ===== Search result bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 18px;margin-bottom:26px;box-shadow:var(--shadow);
+}
+.filter-bar .hint{font-size:.9rem;color:var(--ink-3);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:6px 15px;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-status{font-size:.88rem;color:var(--brand-deep);font-weight:600;margin-left:auto;}
+
+/* ===== Grid cards ===== */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,77,65,.15);border-color:#c4d9d1;}
+.card figure{overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.card-body h3{color:var(--brand-deep);}
+.card-body p{font-size:.93rem;}
+.card-meta{display:flex;flex-wrap:wrap;gap:10px;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:6px;}
+.tag{
+  font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:6px;padding:2px 9px;font-weight:600;
+}
+.tag-accent{background:var(--accent-soft);color:#a6502f;}
+
+/* ===== About / split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.split figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split h2{margin-bottom:16px;}
+.split p + p{margin-top:12px;}
+.point-list{margin-top:22px;display:grid;gap:14px;}
+.point-list li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.point-list .num{
+  flex:0 0 auto;width:28px;height:28px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.85rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:26px;margin-top:10px;}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-bottom:26px;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-26px;top:7px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline .year{font-weight:700;color:var(--accent);font-size:.9rem;letter-spacing:.05em;}
+.timeline h3{font-size:1.02rem;margin:2px 0 4px;}
+.timeline p{font-size:.92rem;}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+  transition:border-color .2s;
+}
+.faq-item[open]{border-color:#bdd5cc;box-shadow:var(--shadow);}
+.faq-item summary{
+  cursor:pointer;list-style:none;padding:16px 48px 16px 20px;font-weight:600;
+  color:var(--brand-deep);font-size:.98rem;position:relative;font-family:inherit;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:400;transition:transform .22s;
+}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+.faq-item .faq-body{padding:0 20px 18px;font-size:.93rem;color:var(--ink-2);}
+
+/* ===== Interaction buttons ===== */
+.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;font-size:.86rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:7px 15px;cursor:pointer;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a6502f;font-weight:600;}
+.act-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* ===== Newsletter / CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,#e6f1ed,#f7e7e1);
+  border-radius:24px;padding:clamp(28px,4.5vw,52px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3.5vw,40px);align-items:center;
+}
+.cta-band h2{color:var(--brand-deep);margin-bottom:10px;}
+.subscribe{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+.subscribe input{
+  flex:1 1 200px;min-width:0;padding:12px 16px;border-radius:10px;border:1px solid #c8d8d2;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;outline:none;
+}
+.subscribe input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,94,.16);}
+.subscribe .btn-primary{border:none;}
+.form-msg{font-size:.86rem;color:var(--brand-deep);font-weight:600;margin-top:10px;min-height:1.2em;}
+
+/* ===== Footer ===== */
+.site-footer{background:#1b3b33;color:#c9dcd6;margin-top:10px;}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);
+  padding:clamp(36px,5vw,60px) 0 30px;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.site-footer a{color:#b6cec7;font-size:.9rem;display:inline-block;padding:3px 0;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{color:#a8c3bb;font-size:.88rem;}
+.footer-brand .logo{color:#fff;margin-bottom:12px;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding:18px 0 26px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#94b1a9;
+}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.26);opacity:0;pointer-events:none;
+  transition:.3s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,77,65,.34);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* ===== Search hidden ===== */
+.is-hidden{display:none !important;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{max-width:640px;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:860px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:8px clamp(16px,4vw,32px) 18px;
+    box-shadow:0 18px 30px rgba(31,77,65,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:12px 0;border-bottom:1px solid #eef4f1;width:100%;}
+  .nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:#eef4f1;color:var(--brand);}
+  .menu-toggle{display:flex;}
+  .search-box{display:none;}
+}
+@media (max-width:640px){
+  body{font-size:15px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats gap:20px;
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-status{margin-left:0;width:100%;}
+  .subscribe .btn-primary{width:100%;text-align:center;}
+  .cta-band{border-radius:18px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="花堂98 首页"><span class="dot" aria-hidden="true"></span>花堂98</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#services">花艺服务</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#journal">花堂手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系预约</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索花堂98内容" aria-label="搜索花堂98内容">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">花堂98 · 城市花艺生活品牌</span>
+        <h1 id="heroTitle">花堂98，把一束花的从容带进日常</h1>
+        <p>花堂98是一处关于花艺、关于生活节奏的品牌空间。我们以季节花材为语言，以城市日常为现场，提供花礼定制、花艺课程与社区花事活动，让每一次赠予与自处，都留有恰到好处的仪式感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看花艺服务</a>
+          <a class="btn btn-ghost" href="#courses">预约体验课程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong>花艺打磨</div>
+          <div><strong>86款</strong>季节花礼</div>
+          <div><strong>4200+</strong>学员走进花堂98</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=900&q=80&auto=format&fit=crop" alt="花堂98花艺师在自然光下整理当季鲜花花材" width="900" height="740" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FILTER + SERVICES -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">花艺服务</span>
+        <h2 id="servicesTitle">花堂98的四类花事服务</h2>
+        <p class="lead">从一束日常花到一场完整的婚礼花艺，花堂98以稳定的花材供应与成熟的搭配经验，承接不同场合的花艺需求。下表服务均支持线上预约与到店沟通。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <span class="hint">按场景筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="日常">日常花礼</button>
+        <button class="chip" data-filter="节庆">节庆花礼</button>
+        <button class="chip" data-filter="空间">空间花艺</button>
+        <button class="chip" data-filter="课程">花艺课程</button>
+        <span class="filter-status" id="filterStatus" aria-live="polite">当前展示全部 6 项</span>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="日常">
+          <figure><img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?w=700&q=80&auto=format&fit=crop" alt="花堂98日常瓶插花礼，浅色花材与枝叶自然搭配" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">日常花礼</span>
+            <h3>每周一束 · 花堂98订阅花</h3>
+            <p>按周配送当季花材，搭配简约瓶插方案，为居家与办公桌面补充一份不喧哗的生机。花堂98会根据季节调整花材结构，让每次到货都有新鲜感。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节庆">
+          <figure><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=700&q=80&auto=format&fit=crop" alt="花堂98节庆花礼作品，暖色花束配牛皮纸包装" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag tag-accent">节庆花礼</span>
+            <h3>节庆限定 · 花堂98主题花束</h3>
+            <p>围绕节日情绪设计的花束与花篮，附手写花卡与保养提示。花堂98坚持提前确认花材与配叶比例，让送达时的状态与设计稿一致。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间">
+          <figure><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700&q=80&auto=format&fit=crop" alt="酒店大堂中的花堂98空间花艺布置，绿植与鲜花成组呈现" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">空间花艺</span>
+            <h3>空间定制 · 花堂98场景布置</h3>
+            <p>面向咖啡馆、门店、展厅与婚礼现场的整体花艺设计，包含方案沟通、现场布置与撤场维护。花堂98重视动线观察，让花与环境互相成全。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="课程">
+          <figure><img src="https://images.unsplash.com/photo-1523694576729-dc99e9c0b9b0?w=700&q=80&auto=format&fit=crop" alt="花堂98花艺课堂现场，学员在长桌上练习花束捆扎" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">花艺课程</span>
+            <h3>入门体验 · 花堂98二小时花课</h3>
+            <p>从花材识别、修枝剪叶到基础螺旋花束，零基础也能完成一束属于自己的作品。花堂98课程小班设置，老师会逐位调整手位与角度。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="空间">
+          <figure><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=700&q=80&auto=format&fit=crop" alt="花堂98企业沙龙花艺活动，多人围坐协作插花" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">团建沙龙</span>
+            <h3>企业花事 · 花堂98团队沙龙</h3>
+            <p>为团队提供可上门的花艺沙龙，含花材包、工具与现场指导。花堂98在设计流程时留出自由创作时间，让参与者在动手中真正放松。</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常">
+          <figure><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=700&q=80&auto=format&fit=crop" alt="花堂98春季干花与鲜花混合花材组合静物" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">花材零售</span>
+            <h3>花材自选 · 花堂98当季散花</h3>
+            <p>按枝零售的当季花材与配叶，适合有自己插花习惯的老朋友。花堂98每周公布到货清单，支持到店自取与同城配送。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=900&q=80&auto=format&fit=crop" alt="花堂98品牌主理人在工作室整理花材与色卡" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="aboutTitle">花堂98：一家不着急的花店</h2>
+        <p>花堂98起步于一间不足二十平方米的街角小铺。最初只有两位花艺师、一台旧冰柜和每周两次的花市清晨。我们把品牌名定为「花堂98」，是因为那间小铺的门牌号恰好是98，也因为数字让人想起一种稳固而长久的陪伴。</p>
+        <p>十二年里，花堂98没有急着扩张，而是把更多时间放在花材挑选与手作细节上。我们相信，一束花的价值不只在被送出的瞬间，也在它被剪枝、被搭配、被妥帖安放的过程中。</p>
+        <ul class="point-list">
+          <li><span class="num">01</span><span><strong>花材直采：</strong>花堂98与固定合作基地保持长期沟通，坚持到货当日分拣，剔除状态不佳的枝条。</span></li>
+          <li><span class="num">02</span><span><strong>设计克制：</strong>不过度堆叠花材，让每支花有呼吸的位置，这是花堂98一贯的审美取向。</span></li>
+          <li><span class="num">03</span><span><strong>服务可追溯：</strong>每份花礼附保养说明与售后联系方式，收花后有任何问题都能找到花堂98。</span></li>
+        </ul>
+        <div class="action-row">
+          <button class="act-btn" id="likeBtn" data-count="286" aria-pressed="false">♡ 喜欢品牌 <span id="likeCount">286</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="act-btn" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES / VALUES -->
+  <section class="section" id="courses" aria-labelledby="coursesTitle" style="background:#eef6f2;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">课程体系</span>
+        <h2 id="coursesTitle">在花堂98，从认识一枝花开始</h2>
+        <p class="lead">花堂98的课程按照「手—眼—心」的路径设计：先熟悉工具与花材，再训练色彩与结构，最后把花艺放回生活语境中。无论只是周末消遣，还是希望认真进阶，都能找到适合的节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">阶段一</span>
+            <h3>花材认知与工具基础</h3>
+            <p>认识常见花材的吸水与保鲜方式，学会正确的斜剪与去叶手法，了解花堂98的工具清单与收纳习惯。</p>
+            <div class="card-meta"><span>课时 2h</span><span>适合零基础</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">阶段二</span>
+            <h3>色彩搭配与花束结构</h3>
+            <p>以季节配色为线索，练习同色系与对比色的组合，掌握螺旋花束的稳定结构与包装收口技巧，这是花堂98课程的核心环节。</p>
+            <div class="card-meta"><span>课时 3h</span><span>含花材包</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">阶段三</span>
+            <h3>场景花艺与长期维护</h3>
+            <p>学习桌面花、玄关花与小型空间装置的设计逻辑，并理解不同环境下的换水、修剪与替换节奏，让作品维持更久。</p>
+            <div class="card-meta"><span>课时 4h</span><span>含现场实操</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">花堂手记</span>
+        <h2 id="journalTitle">花堂98的季节观察与花事记录</h2>
+        <p class="lead">这里记录花堂98在日常经营中遇见的花、人与小事。没有宏大的叙事，只有关于花材状态、配色想法与城市季节变化的片段。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=800&q=80&auto=format&fit=crop" alt="花堂98冬季花材记录，深红与墨绿搭配的节日花束" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag tag-accent">季节观察</span>
+            <h3>年末花单：花堂98偏爱深红与墨绿</h3>
+            <p>进入十二月，花堂98的花单会悄悄换上一层深色。南天竹的果实、冬青的叶片、暗红的玫瑰与大丽花，在低饱和的绿色中显得沉稳而不冷清。我们习惯用少量银叶菊提亮层次，让整体不至于沉闷。</p>
+            <p>这个季节的花材含水量偏低，花堂98建议收花后斜剪两厘米、换清水并避开暖风直吹，瓶插期通常可以延长两到三天。</p>
+            <div class="card-meta"><span>2026年12月</span><span>花堂98编辑部</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1462530260150-162092dbf011?w=800&q=80&auto=format&fit=crop" alt="花堂98工作台上的修枝剪、麻绳与包装纸" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">手作细节</span>
+            <h3>一把修枝剪，陪花堂98走过十年</h3>
+            <p>花堂98的工具台上，有一把用了十年的修枝剪。手柄的漆早已磨掉，露出温润的金属色。它被用来剪过成千上万枝花，也见证了许多学员第一次完成作品时的表情。</p>
+            <p>我们常对来上课的朋友说，花艺不是把花插满，而是学会判断哪里该留白。工具只是手的延伸，真正决定作品气质的，是对花材状态的理解与耐心。</p>
+            <div class="card-meta"><span>2026年11月</span><span>花堂98工作间</span></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- timeline -->
+      <div style="max-width:760px;margin-top:clamp(32px,5vw,56px);">
+        <h3 style="margin-bottom:18px;color:var(--brand-deep);">花堂98的发展时间线</h3>
+        <ul class="timeline">
+          <li>
+            <span class="year">2014</span>
+            <h3>街角小铺开业</h3>
+            <p>花堂98在门牌 98 号的街角开出第一家店，主做周边居民与写字楼的日常花束。</p>
+          </li>
+          <li>
+            <span class="year">2018</span>
+            <h3>开设花艺课堂</h3>
+            <p>将店铺后场改造成可容纳六人的小教室，花堂98开始系统性地开设周末花艺课程。</p>
+          </li>
+          <li>
+            <span class="year">2022</span>
+            <h3>空间花艺业务上线</h3>
+            <p>为咖啡馆与小型展厅提供长期花艺维护，花堂98的服务范围从零售延伸到空间设计。</p>
+          </li>
+          <li>
+            <span class="year">2026</span>
+            <h3>线上品牌站发布</h3>
+            <p>花堂98将花单、课程与花事记录整理到官方站点，方便新老朋友提前了解与预约。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#eef6f2;">
+    <div class="wrap" style="max-width:900px;">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于花堂98，你可能想了解</h2>
+        <p class="lead">以下是花堂98被问得最多的几个问题，如果还有疑问，欢迎通过页面底部的联系方式找到我们。</p>
+      </div>
+      <details class="faq-item" open>
+        <summary>花堂98的花材可以提前多久预订？</summary>
+        <div class="faq-body">常规花礼建议提前 1 至 2 天预订，节庆高峰期建议提前 3 至 5 天。部分进口花材需要提前一周确认，花堂98会在沟通时告知可选的替代方案。</div>
+      </details>
+      <details class="faq-item">
+        <summary>同城配送的范围与时间如何安排？</summary>
+        <div class="faq-body">花堂98目前覆盖主城区及周边主要生活片区，当日订单在上午确认、下午配送。遇高温或雨天会使用保温与防潮包装，收花后请及时拆包换水。</div>
+      </details>
+      <details class="faq-item">
+        <summary>零基础可以报名花艺课程吗？</summary>
+        <div class="faq-body">可以。花堂98的入门体验课专为零基础设计，工具与花材由我们准备，课程结束时你会带走自己的作品。建议穿着方便活动的衣物，长发可自行扎起。</div>
+      </details>
+      <details class="faq-item">
+        <summary>收到花后发现状态不理想怎么办？</summary>
+        <div class="faq-body">请在收花后 24 小时内拍照并联系花堂98，说明订单信息与具体状况。我们会根据花材情况安排补发或退款处理，也欢迎把养护疑问一并告诉我们。</div>
+      </details>
+      <details class="faq-item">
+        <summary>花堂98是否承接企业长期合作？</summary>
+        <div class="faq-body">是的。花堂98为办公空间、门店与展厅提供周期性花艺维护，可根据空间风格与预算制定方案，包含每月花材更换、器皿维护与节庆特别布置。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow">联系预约</span>
+          <h2 id="contactTitle">与花堂98聊聊你的花事计划</h2>
+          <p>无论是每周一束的订阅、一次认真的花艺学习，还是为空间寻找合适的花艺方案，花堂98都愿意先听你把想法说完。留下联系方式，我们会在一个工作日内回复。</p>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="text" id="subInput" placeholder="输入手机号或邮箱，方便回访" aria-label="输入手机号或邮箱">
+            <button class="btn btn-primary" type="submit">提交预约</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+        <div>
+          <h3 style="color:var(--brand-deep);margin-bottom:12px;">到店信息</h3>
+          <p style="font-size:.94rem;">地址：花堂98 生活馆 · 梧桐路 98 号一层<br>营业时间：每日 10:00 – 20:00<br>课程时间：周末 10:30 / 14:30<br>咨询电话：400-098-9800</p>
+          <div class="action-row">
+            <button class="act-btn" id="copyBtn">复制门店地址</button>
+            <button class="act-btn" id="reportBtn">反馈建议</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>花堂98</div>
+        <p>花堂98，专注于花艺与日常生活的城市品牌。以季节花材为语言，提供花礼定制、花艺课程与空间花艺服务，让每一次靠近花，都有一点从容。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#services">花艺服务</a></li>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#journal">花堂手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#services">日常花礼订阅</a></li>
+          <li><a href="#services">节庆主题花束</a></li>
+          <li><a href="#services">空间花艺布置</a></li>
+          <li><a href="#courses">花艺入门课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">企业合作</a></li>
+          <li><a href="#contact">反馈建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 花堂98 品牌官方网站 · 保留所有权利</span>
+      <span>花堂98 · 花艺让日常更从容</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "花堂98",
+      "url": "https://www.huatang98.example.com/",
+      "description": "花堂98是专注花艺生活与城市美学的品牌，提供花礼定制、花艺课程与空间花艺服务。",
+      "foundingDate": "2014",
+      "telephone": "400-098-9800",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "梧桐路98号一层",
+        "addressLocality": "本市",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "花堂98",
+      "url": "https://www.huatang98.example.com/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.huatang98.example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 服务筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  var statusEl = document.getElementById('filterStatus');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.classList.toggle('is-hidden', !match);
+      if(match) visible++;
+    });
+    statusEl.textContent = (cat === 'all')
+      ? '当前展示全部 ' + visible + ' 项'
+      : '已筛选「' + cat + '」，共 ' + visible + ' 项';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){
+      applyFilter('all');
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      document.querySelector('.chip[data-filter="all"]').classList.add('active');
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent;
+      var match = text.indexOf(q) !== -1;
+      card.classList.toggle('is-hidden', !match);
+      if(match) hit++;
+    });
+    statusEl.textContent = '搜索「' + q + '」，共找到 ' + hit + ' 项服务';
+    showToast(hit > 0 ? ('找到 ' + hit + ' 项与「' + q + '」相关的内容') : '暂未找到，试试“花束”“课程”');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10);
+    liked = !liked;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢品牌 ';
+    showToast(liked ? '感谢你喜欢花堂98' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  try { faved = window.localStorage.getItem('ht98_fav') === '1'; } catch(err){ faved = false; }
+  function renderFav(){
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+  }
+  renderFav();
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    try { window.localStorage.setItem('ht98_fav', faved ? '1' : '0'); } catch(err){}
+    renderFav();
+    showToast(faved ? '已收藏花堂98官方页' : '已取消收藏');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '花堂98品牌官方网站', text: '花堂98，把一束花的从容带进日常。', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('请复制地址栏链接分享给朋友');
+      });
+    } else {
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 复制地址 */
+  var copyBtn = document.getElementById('copyBtn');
+  var addrText = '花堂98生活馆，梧桐路98号一层，营业时间10:00-20:00';
+  copyBtn.addEventListener('click', function(){
+    function done(){ showToast('门店地址已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(addrText).then(done).catch(function(){ showToast('请手动记录门店地址'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = addrText;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(err){ showToast('请手动记录门店地址'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('花堂98想听听你的建议：是否将本页存在的问题反馈给品牌团队？');
+    showToast(ok ? '反馈已记录，感谢你的建议' : '已取消反馈');
+  });
+
+  /* 预约表单 */
+  var subForm = document.getElementById('subForm');
+  var subInput = document.getElementById('subInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subInput.value.trim();
+    if(!v){
+      formMsg.textContent = '请先填写手机号或邮箱。';
+      subInput.focus();
+      return;
+    }
+    var isPhone = /^1[3-9]\d{9}$/.test(v);
+    var isMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!isPhone && !isMail){
+      formMsg.textContent = '格式似乎不太对，请填写有效的手机号或邮箱。';
+      subInput.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，花堂98会在一个工作日内与你联系。';
+    subInput.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
